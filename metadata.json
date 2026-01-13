@@ -1,0 +1,5 @@
+{
+  "name": "VoyageSim Java-Port",
+  "description": "A React simulation of a travel logistics system originally designed for Java. Features route deviation, road hazard simulation, vehicle constraints, pause scheduling, and mock MySQL/Oracle database integration.",
+  "requestFramePermissions": []
+}

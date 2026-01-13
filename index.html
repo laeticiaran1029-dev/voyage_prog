@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voyage Simulation (Java Swing Port)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Tahoma:wght@400;700&display=swap');
+      body {
+        font-family: 'Tahoma', sans-serif;
+        background-color: #3b82f6; /* Desktop Blue */
+        background-image: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+        color: black;
+        overflow: hidden; /* Desktop feel */
+        height: 100vh;
+      }
+      /* Custom Scrollbar for Swing feel */
+      ::-webkit-scrollbar {
+        width: 16px;
+        height: 16px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #e0e0e0;
+        border-left: 1px solid #808080;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #c0c0c0;
+        border: 2px solid;
+        border-color: #ffffff #808080 #808080 #ffffff;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root" class="h-full w-full flex items-center justify-center p-4"></div>
+  </body>
+</html>
